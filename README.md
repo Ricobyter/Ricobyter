@@ -187,12 +187,12 @@ Mobile app for the **IIITDMJ CSE department** with login, an admin dashboard, pa
 ## 🕒 Recently Active
 
 <!-- recent_repos starts -->
+- [**heat_map**](https://github.com/Ricobyter/heat_map) · heat_map · `HTML` · updated 2026-12-22
 - [**RoomSync**](https://github.com/Ricobyter/RoomSync) · `Python` · updated 2026-11-16
 - [**truthlens**](https://github.com/Ricobyter/truthlens) · `TypeScript` · updated 2026-09-16
 - [**jobify**](https://github.com/Ricobyter/jobify) · `TypeScript` · updated 2026-09-13
 - [**resume-helper**](https://github.com/Ricobyter/resume-helper) · `TypeScript` · updated 2026-08-26
 - [**zkp-blockchain-identity**](https://github.com/Ricobyter/zkp-blockchain-identity) · Forked from Baranwal-47 repo. A privacy-first student identity verification s… · `Circom` · updated 2026-06-07
-- [**cardly**](https://github.com/Ricobyter/cardly) · `TypeScript` · updated 2026-05-13
 <!-- recent_repos ends -->
 
 <sub>Auto-updated daily by a [GitHub Action](.github/workflows/update-readme.yml).</sub>
